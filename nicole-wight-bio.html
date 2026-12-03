@@ -1,0 +1,251 @@
+<!-- ============================================================
+     NICOLE WIGHT | ABOUT / PROFESSIONAL BIO
+     Squarespace code block (paste HTML + <style> together)
+
+     Third-person bio for the About section. Designed to sit
+     directly below the executive hero and share its palette,
+     type scale, and full-bleed behavior.
+     ============================================================ -->
+
+<section class="nw-bio" aria-labelledby="nw-bio-title">
+  <div class="nw-bio-inner">
+
+    <!-- EYEBROW -->
+    <p class="nw-bio-eyebrow">About</p>
+
+    <!-- NAME + TITLE -->
+    <h2 id="nw-bio-title">Nicole Wight</h2>
+    <p class="nw-bio-role">Product Marketing Executive</p>
+
+    <!-- BIO -->
+    <div class="nw-bio-body">
+      <p class="nw-bio-lead">
+        Nicole Wight is a product marketing executive who helps B2B companies
+        explain what they do in the words their customers actually use. She
+        then builds the go-to-market systems that turn that clarity into
+        adoption, pipeline, and revenue.
+      </p>
+
+      <p>
+        She has held product marketing leadership roles at Meta, AudioEye, and
+        Ministry Brands, across B2B SaaS, FinTech and payments, accessibility,
+        and mission-driven technology. Her experience covers a wide range: a
+        global tech company, high-growth SaaS, and startups where the function
+        had to be built while the business was already moving.
+      </p>
+
+      <p>
+        At Meta, Nicole led or contributed to more than 200 go-to-market
+        motions that lifted feature adoption by an average of 48 percent, and
+        she supported accessibility initiatives reaching more than 2.9 billion
+        users. She has also built a revenue enablement program for 200+
+        employees that supported $37.1M in ARR, and helped grow audiences 30
+        to 50 percent year over year across five global regions.
+      </p>
+
+      <p>
+        Team building is her favorite part of the job. She hires and develops
+        product marketers, then gives them the strategy, systems, and
+        operating rhythms to do their best work. That spans single launches,
+        portfolio strategy, and full GTM transformations.
+      </p>
+
+      <p>
+        Outside of work, Nicole plays guitar on her church's worship team and
+        spends as much time as she can with her husband, their kids, and
+        their two cats.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<style>
+/* =========================================================
+   NICOLE WIGHT | ABOUT / PROFESSIONAL BIO
+   Shares the hero's palette and rhythm. Safe to paste on the
+   same page as the hero: every selector is scoped to .nw-bio.
+   ========================================================= */
+
+/* Full-bleed safety, same as the hero. Delete if the block sits in a
+   full-width section or the hero's copy of this rule is already on the page. */
+html,
+body {
+  overflow-x: clip;
+}
+
+.nw-bio {
+  /* Palette (matches .nw-exec-hero) */
+  --nw-white: #f7f7f8;
+  --nw-gray: #b5b2bd;
+  --nw-purple-soft: #b99cff;
+  --nw-border: rgba(255, 255, 255, 0.22);
+
+  /* Rhythm */
+  --nw-gutter: clamp(1.375rem, 5vw, 5rem);
+
+  position: relative;
+  display: block;
+
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+
+  padding: clamp(3.5rem, 7vw, 6.5rem) var(--nw-gutter);
+
+  background: linear-gradient(145deg, #09070d 0%, #0c0911 55%, #08080a 100%);
+  border-top: 1px solid var(--nw-border);
+
+  color: var(--nw-white);
+}
+
+.nw-bio,
+.nw-bio *,
+.nw-bio *::before,
+.nw-bio *::after {
+  box-sizing: border-box;
+}
+
+.nw-bio-inner {
+  width: 100%;
+  max-width: 92.5rem;
+  margin: 0 auto;
+}
+
+
+/* =========================================================
+   STRAY-BOX RESET (zero specificity, see hero for details)
+   ========================================================= */
+
+.nw-bio :where(*) {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  text-shadow: none;
+  filter: none;
+  font-family: inherit;
+}
+
+.nw-bio :where(*)::before,
+.nw-bio :where(*)::after {
+  content: none !important;
+  display: none !important;
+}
+
+
+/* =========================================================
+   EYEBROW + HEADING
+   ========================================================= */
+
+.nw-bio-eyebrow {
+  margin: 0 0 1.375rem;
+
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+
+  color: var(--nw-purple-soft);
+}
+
+.nw-bio h2 {
+  margin: 0;
+
+  font-size: clamp(2.25rem, 4vw, 3.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+
+  color: var(--nw-white);
+}
+
+.nw-bio-role {
+  margin: 0.75rem 0 0;
+
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+
+  color: #dedbe5;
+}
+
+
+/* =========================================================
+   BODY
+   Single readable column, capped near 70 characters.
+   ========================================================= */
+
+.nw-bio-body {
+  max-width: 46rem;
+  margin-top: 2.375rem;
+}
+
+.nw-bio-body p {
+  margin: 0 0 1.25rem;
+
+  font-size: clamp(1rem, 1.15vw, 1.1875rem);
+  line-height: 1.7;
+
+  /* #b5b2bd on #0c0911 = 9.6:1 */
+  color: var(--nw-gray);
+}
+
+.nw-bio-body p:last-child {
+  margin-bottom: 0;
+}
+
+.nw-bio-body .nw-bio-lead {
+  margin-bottom: 1.5rem;
+
+  font-size: clamp(1.1875rem, 1.6vw, 1.5rem);
+  font-weight: 500;
+  line-height: 1.55;
+  letter-spacing: -0.01em;
+
+  color: #f1eff5;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 37.5rem) {
+
+  .nw-bio {
+    padding: 3.5rem 1.375rem;
+  }
+
+  .nw-bio-body {
+    margin-top: 1.875rem;
+  }
+
+  .nw-bio-body p {
+    font-size: 1rem;
+  }
+
+  .nw-bio-body .nw-bio-lead {
+    font-size: 1.1875rem;
+  }
+
+}
+
+
+/* =========================================================
+   WINDOWS HIGH CONTRAST / FORCED COLORS
+   ========================================================= */
+
+@media (forced-colors: active) {
+
+  .nw-bio {
+    border-top-color: CanvasText;
+  }
+
+}
+</style>

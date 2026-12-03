@@ -18,7 +18,16 @@ Executive PMM hero block for the Squarespace site. Paste the whole file
   near the top of the stylesheet neutralizes them so no unwanted boxes float
   over the hero.
 
-### Accessibility
+## `nicole-wight-bio.html`
+
+Third-person professional bio for the About section (about 220 words). Paste
+the whole file into its own Squarespace **Code Block**, directly below the
+hero. It reuses the hero's palette, type scale, full-bleed layout, and
+stray-box reset, and every selector is scoped to `.nw-bio`, so it is safe on
+the same page as the hero. Body text is 9.6:1 contrast (AAA) and sits in a
+single column capped near 70 characters per line for readability.
+
+### Accessibility (hero)
 
 Built to WCAG 2.2 AA (most text clears AAA):
 
